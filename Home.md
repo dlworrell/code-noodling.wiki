@@ -67,3 +67,19 @@ Update this record after a verified source change, not merely after a chat claim
 Donovan reviews/approves from iOS. Agents produce verified commits and complete authorized merges. No desktop, Working Copy or second signing pass is a dependency for agent-created work.
 
 PM method: the requested Dropbox Senior Project Manager prompt, applied to the repository's actual stack and source. Its website-specific framework examples are not imposed on these projects.
+
+
+<!-- verified-election-gates:start -->
+## Verified election collection gates — October 25, 2026
+
+[code-noodling #77](https://github.com/dlworrell/code-noodling/pull/77) is merged at verified `81909615e6d2b21d68f73dbe6a034de812489162`. Its single PR commit is verified and all applicable hosted checks passed. The deployed [Election Source Watch run](https://github.com/dlworrell/code-noodling/actions/runs/40274041206) passed all 70 watcher tests and held all three states before pending lookup, collection and publication.
+
+| State | Earliest live collection on November 3, 2026 local time | UTC on November 4 |
+|---|---|---|
+| Maine | 21:00 EST | 02:00 |
+| Washington | 21:00 PST | 05:00 |
+| Alaska statewide | 21:00 HST in Adak / 22:00 AKST in Anchorage | 07:00 |
+
+The state-specific guard precedes all source discovery/downloads and applies to manual and forced collection. A simulated clock is allowed only for offline status. The workflow can still launch offline validation before election night; its live/publication commands remain held. The source-linked [operating table](https://github.com/dlworrell/code-noodling/blob/81909615e6d2b21d68f73dbe6a034de812489162/election-analysis/README.md#november-3-2026-collection-gates) records the scheduled poll-closing basis and limits. Historical analysis and remaining scientific/crypto qualification retain their existing dispositions.
+
+<!-- verified-election-gates:end -->
